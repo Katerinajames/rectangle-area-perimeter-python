@@ -1,3 +1,3 @@
 **rectangle-area-perimeter-python** 
 
-This python script calculates the area and the perimeter of a renctangle 
+This Python script calculates the area and  perimeter of a rectangle 
